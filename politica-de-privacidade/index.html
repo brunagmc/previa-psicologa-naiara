@@ -38,8 +38,24 @@
 
 <!-- IAGO:SCHEMA -->
 <!-- /IAGO:SCHEMA -->
+<style id="previa-guia-css">
+.previa-guia{background:#1F1C1B;color:#F3E7E0;font:500 13px/1.3 Outfit,system-ui,sans-serif;border-bottom:3px solid #C98A6C}
+.previa-guia-in{max-width:1320px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.previa-guia-rot{flex:none;display:flex;flex-direction:column;gap:2px}
+.previa-guia-rot strong{color:#fff;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.previa-guia-rot span{color:#CBB8AE;font-size:12px;font-weight:400}
+.previa-guia ol{list-style:none;margin:0;padding:0;display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;counter-reset:pg}
+.previa-guia li{flex:none;counter-increment:pg}
+.previa-guia a{display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#F3E7E0;text-decoration:none;white-space:nowrap}
+.previa-guia a::before{content:counter(pg);display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.14);font-size:11px}
+.previa-guia a:hover{border-color:#C98A6C;color:#fff}
+.previa-guia a[aria-current]{background:#C98A6C;border-color:#C98A6C;color:#fff}
+.previa-guia em{font-style:normal;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;background:#F6D3C2;color:#5E3324;padding:2px 6px;border-radius:999px}
+@media (max-width:899px){.previa-guia-in{flex-direction:column;align-items:stretch;gap:8px;padding:10px 16px}}
+</style>
 </head>
 <body>
+<nav class="previa-guia" aria-label="Páginas da prévia"><div class="previa-guia-in"><p class="previa-guia-rot"><strong>Prévia para aprovação</strong><span>Abra estas páginas. Os outros links ainda estão em construção.</span></p><ol><li><a href="/previa-psicologa-naiara/">Início</a></li><li><a href="/previa-psicologa-naiara/maternidade/">Psicologia perinatal</a></li><li><a href="/previa-psicologa-naiara/maternidade/psicologa-pos-parto/">Psicóloga pós-parto</a></li><li><a href="/previa-psicologa-naiara/blog/escala-de-edimburgo/">Escala de Edimburgo <em>Novo</em></a></li><li><a href="/previa-psicologa-naiara/sobre/">Sobre</a></li><li><a href="/previa-psicologa-naiara/contato/">Contato</a></li><li><a href="/previa-psicologa-naiara/blog/">Blog</a></li><li><a href="/previa-psicologa-naiara/blog/depressao-pos-parto/">Artigo: depressão pós-parto</a></li><li><a href="/previa-psicologa-naiara/politica-de-privacidade/" aria-current="page">Política de privacidade</a></li><li><a href="/previa-psicologa-naiara/obrigado/">Página de obrigado</a></li><li><a href="/previa-psicologa-naiara/404.html">Página de erro</a></li></ol></div></nav>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <div class="topbar">
   <div class="container">
