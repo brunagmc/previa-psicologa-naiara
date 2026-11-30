@@ -1,0 +1,32 @@
+/* Gerado pelo IAgo a partir de docs/07-design-system.json. Não edite à mão: rode iago_aplicar_design. */
+:root {
+  --c-primary: #A35E42;
+  --c-primary-hover: #8C4F37;
+  --c-primary-soft: #F1CAB7;
+  --c-on-primary: #ffffff;
+  --c-accent: #C07758;
+  --c-text: #3A3D42;
+  --c-text-muted: #66615C;
+  --c-surface: #F9F8F6;
+  --c-surface-alt: #F0D4C8;
+  --c-dark: #3A3D42;
+  --c-border: #E3DAD3;
+  --c-success: #3F7A57;
+  --c-error: #A3322A;
+  --c-focus: #A35E42;
+
+  --f-heading: "Playfair Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-body: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-h1: clamp(2.5rem, 1.6rem + 3.6vw, 4.25rem);
+  --fs-h2: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --fs-h4: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --fs-small: .875rem;
+
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-full: 999px;
+  --w-max: 1200px;
+}
