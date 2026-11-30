@@ -244,3 +244,43 @@ document.querySelectorAll('[data-mapa]').forEach(function (botao) {
     });
   });
 })();
+
+/* Escala de Edimburgo: calcula no próprio navegador. Nada é enviado nem guardado. */
+(function () {
+  var form = document.getElementById('edimburgo');
+  if (!form) return;
+  var saida = document.getElementById('edimburgo-resultado');
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var total = 0, faltam = [], item10 = 0;
+    for (var i = 1; i <= 10; i++) {
+      var marcado = form.querySelector('input[name="q' + i + '"]:checked');
+      var grupo = form.querySelector('[data-pergunta="' + i + '"]');
+      if (!marcado) { faltam.push(i); if (grupo) grupo.classList.add('quiz-falta'); continue; }
+      if (grupo) grupo.classList.remove('quiz-falta');
+      var v = parseInt(marcado.value, 10); total += v; if (i === 10) item10 = v;
+    }
+    var aviso = document.getElementById('edimburgo-aviso');
+    if (faltam.length) {
+      aviso.textContent = 'Faltou responder ' + (faltam.length === 1 ? 'a pergunta ' + faltam[0] : 'as perguntas ' + faltam.join(', ')) + '.';
+      aviso.hidden = false;
+      saida.hidden = true;
+      var primeira = form.querySelector('[data-pergunta="' + faltam[0] + '"]');
+      if (primeira) primeira.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    aviso.hidden = true;
+    var faixa = total <= 9 ? 'baixa' : (total <= 12 ? 'media' : 'alta');
+    saida.querySelectorAll('[data-faixa]').forEach(function (el) { el.hidden = el.getAttribute('data-faixa') !== faixa; });
+    saida.querySelector('[data-pontos]').textContent = total;
+    saida.querySelector('[data-urgente]').hidden = item10 === 0;
+    saida.hidden = false;
+    saida.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    saida.focus({ preventScroll: true });
+  });
+  form.addEventListener('change', function (ev) {
+    var g = ev.target.closest('[data-pergunta]'); if (g) g.classList.remove('quiz-falta');
+  });
+  var refazer = document.getElementById('edimburgo-refazer');
+  if (refazer) refazer.addEventListener('click', function () { form.reset(); saida.hidden = true; form.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+})();
