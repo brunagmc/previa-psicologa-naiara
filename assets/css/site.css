@@ -518,3 +518,7 @@ h2 + .answer, h2 + p { margin-top: 18px; }
 .article-body .btn-primary, .article-body .btn-primary:hover { color: #fff; }
 .article-body .btn-secondary, .article-body .btn-secondary:hover { color: var(--c-text); }
 .article-body .btn-light, .article-body .btn-light:hover { color: var(--c-primary-hover); }
+
+/* botão secundário: ao passar o mouse, terracota com texto branco (nunca escuro sobre escuro) */
+.btn-secondary:hover, .article-body .btn-secondary:hover { background: var(--c-primary-hover); border-color: var(--c-primary-hover); color: #fff; }
+.hero-foto .btn-secondary:hover { background: rgba(255, 255, 255, .12); border-color: #fff; color: #fff; }
