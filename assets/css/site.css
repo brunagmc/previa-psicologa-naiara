@@ -522,3 +522,6 @@ h2 + .answer, h2 + p { margin-top: 18px; }
 /* botão secundário: ao passar o mouse, terracota com texto branco (nunca escuro sobre escuro) */
 .btn-secondary:hover, .article-body .btn-secondary:hover { background: var(--c-primary-hover); border-color: var(--c-primary-hover); color: #fff; }
 .hero-foto .btn-secondary:hover { background: rgba(255, 255, 255, .12); border-color: #fff; color: #fff; }
+
+/* grade de 3 cartões no tablet: o terceiro ocupa a linha inteira, sem cartão sozinho pela metade */
+@media (min-width: 640px) and (max-width: 1023px) { .grid-3 > :nth-child(3):last-child { grid-column: 1 / -1; } }
