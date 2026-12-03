@@ -525,3 +525,6 @@ h2 + .answer, h2 + p { margin-top: 18px; }
 
 /* grade de 3 cartões no tablet: o terceiro ocupa a linha inteira, sem cartão sozinho pela metade */
 @media (min-width: 640px) and (max-width: 1023px) { .grid-3 > :nth-child(3):last-child { grid-column: 1 / -1; } }
+
+/* última linha do rodapé fica acima do botão flutuante do WhatsApp (não esconde os ícones das redes) */
+.site-footer .footer-bottom { padding-bottom: 80px; }
