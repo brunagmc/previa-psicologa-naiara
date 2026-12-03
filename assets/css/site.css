@@ -528,3 +528,14 @@ h2 + .answer, h2 + p { margin-top: 18px; }
 
 /* última linha do rodapé fica acima do botão flutuante do WhatsApp (não esconde os ícones das redes) */
 .site-footer .footer-bottom { padding-bottom: 80px; }
+
+/* links sem sublinhado (pedido da Bruna): ao passar o mouse ou selecionar, o link muda de cor */
+a { text-decoration: none; transition: color .2s ease; }
+:where(p, li, dd, td, .answer, .fontes) a:where(:not(.btn, .card-link, .nav-link, .canal, .mega-item)) { font-weight: 600; }
+:where(p, li, dd, td, .answer, .fontes) a:where(:not(.btn, .card-link, .nav-link, .canal, .mega-item)):hover { color: var(--c-text); }
+.article-body a:where(:not(.btn, .card-link)):hover { color: var(--c-text); }
+.card-link:hover { color: var(--c-text); }
+.site-footer a:hover, .footer-urgencia a:hover { color: var(--c-on-dark-accent); text-decoration: none; }
+.footer-urgencia a { text-decoration: none; font-weight: 600; }
+.footer-bottom button { text-decoration: none; transition: color .2s ease; }
+.footer-bottom button:hover { color: var(--c-on-dark-accent); }
