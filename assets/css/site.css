@@ -539,3 +539,6 @@ a { text-decoration: none; transition: color .2s ease; }
 .footer-urgencia a { text-decoration: none; font-weight: 600; }
 .footer-bottom button { text-decoration: none; transition: color .2s ease; }
 .footer-bottom button:hover { color: var(--c-on-dark-accent); }
+
+/* parágrafo depois de lista com ícones: respiro */
+.checklist + p { margin-top: 24px; }
